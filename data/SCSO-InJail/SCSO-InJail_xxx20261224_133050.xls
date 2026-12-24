@@ -1,0 +1,18 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"><html><head><title>Serv-U - Error Occurred</title><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><script type="text/javascript" language="JavaScript">var g_bIsWebClient=false;var agent=navigator.userAgent.toLowerCase();var bIs_iPhone=false,bIs_BlackBerry=false,bIs_IEMobile=false,bIs_AndroidMobile=false,bIs_KindleMobile=false;if((agent.indexOf('iphone')!=-1)||(agent.indexOf('ipod')!=-1))bIs_iPhone=true;if((agent.indexOf('blackberry')!=-1))bIs_BlackBerry=true;if((agent.indexOf('iemobile')!=-1)||(agent.indexOf('windows phone')!=-1))bIs_IEMobile=true;if((agent.indexOf('android')!=-1))bIs_AndroidMobile=true;if((agent.indexOf('kindle')!=-1)||(agent.indexOf('silk')!=-1))bIs_KindleMobile=true;if(bIs_iPhone||bIs_BlackBerry||bIs_IEMobile||bIs_AndroidMobile||bIs_KindleMobile){var sMobileErrorCode="1";var sMobileErrorTxt="ERROR: The operation cannot be performed.";window.location='/Web Client/Mobile/MError.htm?Err='+sMobileErrorCode+'&Errtxt='+sMobileErrorTxt;}var g_sWebFilePath="/Web Client/";var g_sFontOverride="font-family:Arial,sans-serif !important;font-size:11px;";var g_sUnknownError="ERROR: Operation was not successful, an unknown error occurred.  Your session may have timed out.  Please try logging in again.";var g_bIslocalAdminBrowser=false;var g_sCommonPath="/Common/";if(0){g_bIslocalAdminBrowser=true;}var g_bDisableBranding=false;var g_bHasCustomLogo=false;if(0){g_bDisableBranding=true;}if(0){g_bHasCustomLogo=true;}</script><script type="text/javascript" language="JavaScript" src="/Common/Scripts/BrowserCheckAW.js"></script><script type="text/javascript" language="JavaScript">BlankGif=new Image();BlankGif.src="/Common/Images/blank.gif";</script><!--[if lt IE 7]><script type="text/javascript" language="javascript">g_bIE7 = false;</script><style type="text/css">img, .ToolTipPointerCell, .TopPointer,.ToolTipLeftCornerBottom,.ToolTipRightCornerBottom {behavior: url("/Common/Scripts/pngbehavior.htc");}</style><![endif]--><link type="text/css" href="/Common/Style/Dialog.css" rel="stylesheet" /><link type="text/css" href="/%25CUSTOM_HTML_LOGIN_CSS%25/Web Client/Style/Login.css" rel="stylesheet" /><script type="text/javascript" language="JavaScript" src="/Common/Scripts/functions.js"></script></head><body>
+<div class="MainContain">
+	<div id="Header">
+		<img src="/%25CUSTOM_HTML_DIR%25/Images/Header-Serv-U1024x150.jpg">
+	</div>
+	<div><h2>Public Access is available by using the <br />username: public <br/>and the<br/> password: public</h2></div>
+	<div id="LoginContainer">
+
+<div style="height:100px;vertical-align:middle;margin:10px;"><span id="error"></span><div id="ListDirlnk" style="margin-top:10px;"><a href="/Web Client/ListDir.htm?Dir=%2F">Click here to list your current directory.</a></div></div>
+	
+	</div>
+	<div style="clear:both"></div>
+	<div id="Footer">
+	
+	</div>
+</div>
+
+<script type="text/javascript" language="javascript">var nErrorCode=1;var sResultText="ERROR: The operation cannot be performed.";if(parseInt(nErrorCode)==907)document.getElementById("ListDirlnk").style.display="none";document.getElementById("error").innerHTML=sResultText;LoadUserTheme();if(document.getElementById("SULoginLogo"))LoadCustomImage(g_bDisableBranding,g_bHasCustomLogo);</script></body></html>
